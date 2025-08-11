@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kb-project>
+ <depends-on-projects/>
+ <used-by-projects/>
+ <paths>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/el-api.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/websocket-api.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-i18n-zh-CN.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-api.jar"/>
+  <path value="C:/Users/Virendra.1.Kumar/Training/web-workspace/FlightCRUDApp/src/main/webapp/WEB-INF/lib/jakarta.servlet.jsp.jstl-2.0.0.jar">
+   <libraries>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/c-1_0-rt.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/c-1_0.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/c.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/fmt-1_0-rt.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/fmt-1_0.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/fmt.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/fn.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/permittedtaglibs.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/scriptfree.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/sql-1_0-rt.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/sql-1_0.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/sql.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/x-1_0-rt.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/x-1_0.tld" project="FlightCRUDApp"/>
+    </library>
+    <library class="tld">
+     <id class="model-object"
+      path="FileSystems/lib-jakarta.servlet.jsp.jstl-2.0.0.jar/meta-inf/x.tld" project="FlightCRUDApp"/>
+    </library>
+   </libraries>
+  </path>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-coyote-ffm.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-i18n-ja.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/catalina-storeconfig.jar"/>
+  <path value="C:/Users/Virendra.1.Kumar/Training/web-workspace/FlightCRUDApp/src/main/webapp/WEB-INF/lib/mysql-connector-j-9.3.0.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/catalina-ha.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/jasper.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/catalina.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/ecj-4.27.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-i18n-ko.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/servlet-api.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-i18n-fr.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-dbcp.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/catalina-tribes.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-i18n-es.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/annotations-api.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-util-scan.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-jdbc.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/catalina-ssi.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-coyote.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-util.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-jni.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/websocket-client-api.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-i18n-pt-BR.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/jakartaee-migration-1.0.9-shaded.jar"/>
+  <path value="C:/Users/Virendra.1.Kumar/Training/web-workspace/FlightCRUDApp/src/main/webapp/WEB-INF/lib/jakarta.servlet.jsp.jstl-api-2.0.0.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/jaspic-api.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-websocket.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-i18n-cs.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/jasper-el.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-i18n-de.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/jsp-api.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/catalina-ant.jar"/>
+  <path value="C:/Tomcat/apache-tomcat-10.1.43/lib/tomcat-i18n-ru.jar"/>
+ </paths>
+ <validation>
+  <core validator-id="jboss.cdi.core"/>
+  <el>
+   <linked-el length="20" name="%0" offset="1430" path="%1"/>
+   <linked-el length="26" name="%0" offset="1596" path="%1"/>
+   <linked-el length="38" name="%0" offset="1504" path="%2"/>
+   <linked-el length="51" name="%0" offset="1728" path="%2"/>
+   <linked-el length="49" name="%0" offset="1649" path="%1"/>
+   <linked-el length="39" name="%0" offset="1285" path="%2"/>
+   <linked-el length="19" name="%0" offset="1065" path="%2"/>
+   <linked-el length="19" name="%0" offset="975" path="%2"/>
+   <linked-el length="26" name="%0" offset="1482" path="%1"/>
+   <linked-el length="19" name="%0" offset="686" path="%2"/>
+   <linked-el length="33" name="%0" offset="1136" path="%2"/>
+   <linked-el length="21" name="%0" offset="1377" path="%1"/>
+   <linked-el length="51" name="%0" offset="1822" path="%1"/>
+   <linked-el length="19" name="%0" offset="786" path="%2"/>
+   <linked-el length="24" name="%0" offset="1540" path="%1"/>
+   <linked-el length="19" name="%0" offset="916" path="%2"/>
+   <linked-el length="51" name="%0" offset="2164" path="%2"/>
+   <linked-el length="49" name="%0" offset="1942" path="%2"/>
+   <linked-el length="15" name="%3" offset="1325" path="%1"/>
+   <linked-el length="24" name="%4" offset="1540" path="%1"/>
+   <linked-el length="49" name="%4" offset="1942" path="%2"/>
+   <linked-el length="20" name="%5" offset="1430" path="%1"/>
+   <linked-el length="38" name="%5" offset="1504" path="%2"/>
+   <linked-el length="26" name="%6" offset="1596" path="%1"/>
+   <linked-el length="51" name="%6" offset="2164" path="%2"/>
+   <linked-el length="33" name="%7" offset="1136" path="%2"/>
+   <linked-el length="49" name="%7" offset="1649" path="%1"/>
+   <linked-el length="51" name="%7" offset="1822" path="%1"/>
+   <linked-el length="21" name="%8" offset="1377" path="%1"/>
+   <linked-el length="39" name="%8" offset="1285" path="%2"/>
+   <linked-el length="26" name="%9" offset="1482" path="%1"/>
+   <linked-el length="51" name="%9" offset="1728" path="%2"/>
+  </el>
+ </validation>
+ <aliases>
+  <alias path="flight" value="%0"/>
+  <alias path="listFlight" value="%3"/>
+  <alias path="flight.arrivalCity" value="%4"/>
+  <alias path="flight.airline" value="%5"/>
+  <alias path="flight.departureTime" value="%6"/>
+  <alias path="flight.id" value="%7"/>
+  <alias path="/FlightCRUDApp/src/main/webapp/flight-form.jsp" value="%2"/>
+  <alias path="flight.flightNo" value="%8"/>
+  <alias path="flight.departureCity" value="%9"/>
+  <alias path="/FlightCRUDApp/src/main/webapp/flight-list.jsp" value="%1"/>
+ </aliases>
+ <includes/>
+ <uris>
+  <uri value="http://java.sun.com/jsp/jstl/core">
+   <prefix>c</prefix>
+  </uri>
+ </uris>
+</kb-project>

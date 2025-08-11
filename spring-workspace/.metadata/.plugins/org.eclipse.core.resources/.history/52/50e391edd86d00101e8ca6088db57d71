@@ -1,0 +1,12 @@
+package com.coforge.training.springweb.model;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Jul 31, 2025
+* Time		:12:07:35 PM
+* Project	:spring-web
+*/
+
+public class Reservation {
+
+}

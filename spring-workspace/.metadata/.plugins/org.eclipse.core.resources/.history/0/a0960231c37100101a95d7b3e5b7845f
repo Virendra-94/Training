@@ -1,0 +1,21 @@
+package com.coforge.training.productrestapi.model;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Aug 5, 2025
+* Time		:11:41:42 AM
+* Project	:product-restapi
+*/
+
+public class DealerAndAddressProjection {
+
+	//Model class to perform Inner Join Dealer & Address classes
+	   private Long id;
+		private String fname;
+		private String lname;
+		private String phoneNo;
+		private String email;
+		private String street;
+		private  String city;
+		private  int pincode;
+}

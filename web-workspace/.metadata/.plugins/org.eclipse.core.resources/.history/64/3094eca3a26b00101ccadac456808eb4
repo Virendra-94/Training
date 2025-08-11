@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Input Employee Details</title>
+
+<style>
+/* Import a modern font for a clean look */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif; /* Applied to the entire body */
+    background-color: #e8f5e9; /* Very light green, soft and inviting */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: #2e7d32; /* Deep green for a sophisticated feel */
+    margin-bottom: 30px;
+    font-size: 2.8em; /* Prominent heading */
+    font-weight: 700; /* Bold */
+    letter-spacing: -0.5px;
+}
+
+form {
+    background-color: #ffffff; /* Crisp white background for the form */
+    width: 450px; /* Slightly wider for better spacing */
+    max-width: 95%; /* Ensure responsiveness */
+    padding: 35px;
+    border-radius: 15px; /* Softer, more pronounced rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Elevated shadow for depth */
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Increased spacing between form field groups */
+}
+
+/* Group labels and inputs for better visual organization */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    color: #424242; /* Darker gray for labels, easy to read */
+    font-weight: 500; /* Medium bold */
+    margin-bottom: 8px; /* More space between label and input */
+    font-size: 1.05em;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 2px; /* Increased padding for larger input fields */
+    border: 1px solid #c8e6c9; /* Light green border, matching the theme */
+    border-radius: 8px; /* Rounded input fields */
+    box-sizing: border-box;
+    font-size: 1em;
+    color: #333; /* Darker text in input fields */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #2e7d32; /* Deep green border on focus */
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.2); /* Subtle glow on focus */
+    outline: none;
+}
+
+button[type="submit"] {
+    background-color: #4caf50; /* Vibrant green for the submit button */
+    color: #fff;
+    padding: 15px 30px; /* Larger button, easier to click */
+    border: none;
+    border-radius: 10px; /* More rounded button corners */
+    cursor: pointer;
+    font-size: 1.2em; /* Larger font size for the button text */
+    font-weight: 600;
+    margin-top: 25px; /* More space above the button */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    align-self: center;
+    width: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+button[type="submit"]:hover {
+    background-color: #388e3c; /* Darker green on hover */
+    transform: translateY(-3px); /* Slightly more pronounced lift effect */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Enhanced shadow on hover */
+}
+
+button[type="submit"]:active {
+    background-color: #2e7d32; /* Even darker green on click */
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+</style>
+</head>
+<body>
+	<h1 style="text-align: center; color: blue;">Enter Employee
+		Details</h1>
+	<form method="post" action="EmployeeServlet">
+		<label for="name">Name:</label> <input type="text" id="name"
+			name="name" required><br>
+		<br> <label for="department">Department:</label> <input
+			type="text" id="department" name="department" required><br>
+		<br> <label for="salary">Salary:</label> <input type="number"
+			id="salary" name="salary" step="0.01" required><br>
+		<br>
+
+		<button type="submit">Save Employee</button>
+	</form>
+</body>
+</html>

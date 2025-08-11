@@ -1,0 +1,12 @@
+package com.coforge.training.helloworld.model;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Jul 31, 2025
+* Time		:3:10:51 PM
+* Project	:hello-world
+*/
+
+public class Employee {
+
+}

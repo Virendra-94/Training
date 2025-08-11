@@ -1,0 +1,19 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+	pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Management System</title>
+	<link rel="stylesheet"
+		href="/studentsoft/resources/static/css/index.css">
+
+</head>
+<body>
+	
+	<h1>Spring University</h1>
+	<img src="/studentsoft/resources/static/images/logo.png">
+	<h2>Student Management System</h2>
+	<hr>
+</body>
+</html>

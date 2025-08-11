@@ -1,0 +1,12 @@
+package com.coforge.training.studentcrud.repository;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Aug 1, 2025
+* Time		:3:02:17 PM
+* Project	:student-management
+*/
+
+public class StudentRowMapper {
+
+}

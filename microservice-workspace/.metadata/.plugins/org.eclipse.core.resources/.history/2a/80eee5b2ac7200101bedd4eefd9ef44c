@@ -1,0 +1,12 @@
+package com.coforge.training.stopshop.repository;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date 		:Aug 6, 2025
+* Time		:3:33:10 PM
+* Project	: product-service
+*/
+
+public interface ProductRepository {
+
+}

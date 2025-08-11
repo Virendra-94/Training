@@ -1,0 +1,33 @@
+package com.coforge.training.springweb.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import jakarta.servlet.http.HttpServletRequest;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Jul 31, 2025
+* Time		:9:58:43 AM
+* Project	:spring-web
+*/
+
+@Controller
+public class LoginContoller {
+
+	@GetMapping("/login")
+	public String showLoginForm() {
+		return "login";
+	}
+	
+//	@GetMapping("/bye")
+//	public String showLoginForm1() {
+//		return "signin";
+//	}
+//	
+//	@PostMapping("/process")
+//	public String checkUser(HttpServletRequest req, Model m) {
+//		return "signin";
+//	}
+}

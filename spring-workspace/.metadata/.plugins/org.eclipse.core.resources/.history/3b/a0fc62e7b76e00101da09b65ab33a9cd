@@ -1,0 +1,63 @@
+package com.coforge.training.studentcrud.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import com.coforge.training.studentcrud.model.Student;
+import com.coforge.training.studentcrud.service.StudentService;
+
+/**
+ * Author	:Virendra.1.Kumar
+ * Date		:Aug 1, 2025
+ * Time		:12:35:43 PM
+ * Project	:student-management
+ */
+
+
+/*
+ * The @Controller annotation in Spring is used to indicate that an application 
+ * component is a web request handler, such as a controller class or method. 
+ * This annotation is typically used in combination with other annotations, 
+ * such as @RequestMapping, to specify the URL(s) to which the controller should 
+ * respond. 
+ * The @Controller annotation is used to enable annotation-based configuration for 
+ * controllers, allowing developers to define request handling methods and specify 
+ * the HTTP methods they respond to. 
+ * It is a key part of the Spring Framework's web application architecture.
+ */
+@Controller
+public class StudentController {
+
+	@Autowired
+	private StudentService studentService;
+
+	//http://localhost:8085/studentsoft/
+	//Program Flow - Client Request --> FC --> UserController --> View
+	@GetMapping("/")
+	public String displayHomePage() {
+		return "index";
+	}
+
+	//http://localhost:8085/studentsoft/new
+	//Program Flow - Client Request --> FC --> UserController --> Model --> View
+	@GetMapping("/new")
+	public String displayStudentAddForm(Model m) {
+		Student student=new Student();
+		m.addAttribute(student);
+		return "student-form"; //returns view + student Object
+	}
+
+	// Program Flow - 
+	// Client Request --> FC --> UserController (Model Layer) --> Service --> 
+	// DAO Layer ---> Database(MySQL)
+	@PostMapping("/students")
+	public String saveStudent(@ModelAttribute("student") Student stud) {
+		studentService.save(stud); //Invoke save() of Service Layer
+		return "redirect:/students"; //redirect to students route - GET request
+	}
+}

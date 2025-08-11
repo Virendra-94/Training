@@ -1,0 +1,4 @@
+#Tomcat publish data
+#Thu Jul 31 14:17:23 IST 2025
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\Virendra.1.Kumar\\.m2\\repository\\org\\springframework\\spring-web\\6.1.14\\spring-web-6.1.14.jar=C\:\\Tomcat\\apache-tomcat-10.1.43\\wtpwebapps\\spring-web\\WEB-INF\\lib\\spring-web-6.1.14.jar
+org.eclipse.jst.jee.server\:spring-web=C\:\\Tomcat\\apache-tomcat-10.1.43\\wtpwebapps\\spring-web

@@ -1,0 +1,25 @@
+<html>
+
+<head>
+<title>Hibernate Web App</title>
+<style>
+	h1{color:blue;text-align:center}
+	p{color:brown;text-align:center}
+	
+	body{background-color: aqua; text-align:center}
+	.button {
+  background-color: #4CAF50; /* Green */
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+  display: inline-block;
+  margin: 4px 2px;
+}
+</head>
+<body>
+	<h1>Welcome to Hibernate Web App!</h1>
+</body>
+</html>

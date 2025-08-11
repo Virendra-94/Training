@@ -1,0 +1,28 @@
+package com.coforge.training.shopstop.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.coforge.training.shopstop.model.Order;
+import com.coforge.training.stopshop.model.Product;
+
+/**
+ * Author	:Virendra.1.Kumar
+ * Date 		:Aug 6, 2025
+ * Time		:4:42:58 PM
+ * Project	: order-service
+ */
+
+@RestController
+@RequestMapping("/api")
+public class OrderController {
+
+	//Inject instance of OrderService
+	@Autowired
+	private Order orderService;
+
+	//Inject instance of FeignClient
+	@Autowired
+	private Product productClient; 
+}

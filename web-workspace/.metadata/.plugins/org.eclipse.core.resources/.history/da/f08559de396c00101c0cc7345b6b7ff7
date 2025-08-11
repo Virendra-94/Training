@@ -1,0 +1,14 @@
+package com.coforge.training.hibernateweb;
+
+import java.sql.Date;
+
+//Inheritance Mapping
+public class Candidate extends Person{
+
+	private Date joiningDate;
+	private String departmentName;
+	
+	
+	
+	
+}

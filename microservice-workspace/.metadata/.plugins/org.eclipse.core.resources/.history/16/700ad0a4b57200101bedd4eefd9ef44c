@@ -1,0 +1,12 @@
+package com.coforge.training.shopstop.model;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date 		:Aug 6, 2025
+* Time		:4:36:11 PM
+* Project	: order-service
+*/
+
+public class Order {
+
+}

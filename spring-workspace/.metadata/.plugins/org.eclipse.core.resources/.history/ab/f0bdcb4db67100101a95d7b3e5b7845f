@@ -1,0 +1,21 @@
+package com.coforge.training.productrestapi.repository;
+
+import java.util.Optional;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.coforge.training.productrestapi.model.Dealer;
+
+/**
+* Author  :Shivangi.Rai
+* Date    :Aug 4, 2025
+* Time    :3:59:47 AM
+* Project :product-restapi
+*/
+
+//Repository for Dealer Registration & Login
+public interface DealerRepository extends JpaRepository<Dealer, Long> {
+	
+//public Optional<Dealer> findByEmail(String email);
+
+}

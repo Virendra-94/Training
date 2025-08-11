@@ -1,0 +1,12 @@
+package com.coforge.training.helloservice.controller;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date 		:Aug 6, 2025
+* Time		:11:50:40 AM
+* Project	: hello-service
+*/
+
+public class HelloWorldController {
+
+}

@@ -1,0 +1,20 @@
+package com.coforge.training.studentcrud.repository;
+
+import org.springframework.jdbc.core.RowMapper;
+
+import com.coforge.training.studentcrud.model.Student;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Aug 1, 2025
+* Time		:3:02:17 PM
+* Project	:student-management
+*/
+
+public class StudentRowMapper implements RowMapper<Student> {
+
+	@Override
+	public Student mapRow(ResultSet rs, int rowNum) throw SQLException{
+		
+	}
+}

@@ -1,0 +1,5 @@
+spring.application.name=hello-world
+
+#Tomcat Properties
+server.port=8082
+server.servlet.context-path=/myweb

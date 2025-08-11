@@ -1,0 +1,20 @@
+package com.coforge.training.helloservice.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date 		:Aug 6, 2025
+* Time		:12:24:37 PM
+* Project	: hello-service
+*/
+
+@RestController
+public class DemoMessageController {
+
+	@GetMapping("/virendra")
+    public String sayHello() {
+        return "This message is from DemoMessageController 👍👍";
+    }
+}

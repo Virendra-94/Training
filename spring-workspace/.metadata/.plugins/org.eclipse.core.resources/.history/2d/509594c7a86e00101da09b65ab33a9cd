@@ -1,0 +1,18 @@
+package com.coforge.training.studentcrud.repository;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Repository;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Aug 1, 2025
+* Time		:12:54:11 PM
+* Project	:student-management
+*/
+
+@Repository
+public class StudentDAO {
+
+	@Autowired
+	private JdbcTemplate jdbcTemplate;
+}

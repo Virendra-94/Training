@@ -1,0 +1,44 @@
+package com.coforge.training.studentcrud.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import com.coforge.training.studentcrud.model.Student;
+
+/**
+ * Author	:Virendra.1.Kumar
+ * Date		:Aug 1, 2025
+ * Time		:12:35:43 PM
+ * Project	:student-management
+ */
+
+
+/*
+ * The @Controller annotation in Spring is used to indicate that an application 
+ * component is a web request handler, such as a controller class or method. 
+ * This annotation is typically used in combination with other annotations, 
+ * such as @RequestMapping, to specify the URL(s) to which the controller should 
+ * respond. 
+ * The @Controller annotation is used to enable annotation-based configuration for 
+ * controllers, allowing developers to define request handling methods and specify 
+ * the HTTP methods they respond to. 
+ * It is a key part of the Spring Framework's web application architecture.
+ */
+@Controller
+public class StudentController {
+
+	//Program Flow - Client Request --> FC --> UserController --> View
+	@GetMapping("/")
+	public String displayHomePage() {
+		return "index";
+	}
+
+	//Program Flow - Client Request --> FC --> UserController --> Model --> View
+	@GetMapping("/new")
+	public String displayStudentAddForm(Model m) {
+		Student student=new Student();
+		m.addAttribute(student);
+		return "student-form"; //returns view + student Object
+	}
+}

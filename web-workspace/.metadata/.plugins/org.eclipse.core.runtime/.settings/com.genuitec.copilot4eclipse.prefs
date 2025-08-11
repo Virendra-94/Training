@@ -1,0 +1,5 @@
+copilotAutoShowCompletions=false
+copilotCompletionsGloballyDisabledPreference=true
+copilotDisabledLangIdsPreference=abap,aspdotnet,bibtex,blade,c,csharp,cpp,css,cuda,clojure,cobol,coffee,dart,diff,dockerfile,dotenv,elixir,erlang,fsharp,fortran,go,graphql,groovy,html,haml,handlebars,haskell,ini,json,jsonc,java,javascript,javascriptreact,julia,kotlin,lisp,latex,less,lua,makefile,markdown,matlab,objective-cpp,php,perl,plaintext,powershell,pug,python,r,razor,ruby,rust,scss,sql,sass,scala,shaderlab,shellscript,slim,stylus,svelte,swift,typescript,typescript-react,vb,vue,bat,xml,xsl,verilog,vim
+eclipse.preferences.version=1
+workspaceLabels=java,maven

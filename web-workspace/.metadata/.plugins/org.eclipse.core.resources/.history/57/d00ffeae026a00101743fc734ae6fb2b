@@ -1,0 +1,13 @@
+package com.coforge.training.hibernatedemo;
+
+public class Student {
+
+	/*
+	 * Entity class for Hibernate using Annotation Configuration
+	 */
+
+
+	private int rollNumber;
+	private String name,branch;
+	private double marks;
+}

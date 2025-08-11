@@ -1,0 +1,30 @@
+package com.coforge.training.clientservice.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date 		:Aug 6, 2025
+* Time		:12:29:20 PM
+* Project	: client-service
+*/
+
+public class DemoMessageController {
+
+	//Instance of feign
+		private final DemoMessageClient demoClient;
+
+		//DI Using Constructor
+		
+		
+		//Open Postman/Browser - http://localhost:8091/get-hello
+		@GetMapping("/get-hello")
+		public String getMethodName() {
+			return demoClient.getHello();
+		}
+
+		public DemoMessageController(DemoMessageClient demoClient) {
+			super();
+			this.demoClient = demoClient;
+		}
+}

@@ -1,0 +1,12 @@
+package com.coforge.training.studentcrud.model;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Aug 1, 2025
+* Time		:12:59:05 PM
+* Project	:student-management
+*/
+
+public class Student {
+
+}

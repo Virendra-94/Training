@@ -1,0 +1,12 @@
+package com.coforge.training.productrestapi.controller;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Aug 5, 2025
+* Time		:9:40:16 AM
+* Project	:product-restapi
+*/
+
+public class ProductController {
+
+}

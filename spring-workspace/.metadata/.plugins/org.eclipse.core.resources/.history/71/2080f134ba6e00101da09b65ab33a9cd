@@ -1,0 +1,26 @@
+package com.coforge.training.studentcrud.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.coforge.training.studentcrud.model.Student;
+import com.coforge.training.studentcrud.repository.StudentDAO;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Aug 1, 2025
+* Time		:1:04:12 PM
+* Project	:student-management
+*/
+
+@Service
+public class StudentService {
+
+	//Inject Object of repository class to perform DB Operations
+		@Autowired
+		private StudentDAO studentDAO;
+		
+		public int save(Student stud) {	
+			return studentDAO.save(stud); //call save method of DAO class
+		}
+}

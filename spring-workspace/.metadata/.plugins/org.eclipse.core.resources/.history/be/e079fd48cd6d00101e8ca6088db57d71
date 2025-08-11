@@ -1,0 +1,12 @@
+package com.coforge.training.springweb.controller;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Jul 31, 2025
+* Time		:10:43:05 AM
+* Project	:spring-web
+*/
+
+public class UserController {
+
+}

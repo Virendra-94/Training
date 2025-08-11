@@ -1,0 +1,17 @@
+package com.coforge.training.stopshop.controller;
+
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date 		:Aug 6, 2025
+* Time		:3:37:38 PM
+* Project	: product-service
+*/
+
+@RestController
+@RequestMapping("/api")
+public class ProductController {
+
+}

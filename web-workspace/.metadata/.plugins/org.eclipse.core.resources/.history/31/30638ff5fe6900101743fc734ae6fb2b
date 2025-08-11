@@ -1,0 +1,10 @@
+package com.coforge.training.hibernatedemo;
+
+public class Product {
+
+	//Model class for Product entity using Constructor-based initialization
+	private long pid;
+	    private String name;
+	    private String description;
+	    private float price;
+}

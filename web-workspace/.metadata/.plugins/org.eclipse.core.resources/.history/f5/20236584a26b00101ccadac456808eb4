@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Input Employee Details</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern, readable font */
+    background-color: #f0f2f5; /* Soft, light background color */
+    display: flex; /* Use flexbox for easy centering */
+    flex-direction: column; /* Stack elements vertically */
+    justify-content: center; /* Center content vertically */
+    align-items: center; /* Center content horizontally */
+    min-height: 100vh; /* Ensure the body takes full viewport height */
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: #333; /* Darker heading for better contrast */
+    margin-bottom: 30px;
+    font-size: 2.5em; /* Larger heading for emphasis */
+    font-weight: 600;
+}
+
+form {
+    background-color: #fff; /* White background for the form */
+    width: 400px; /* Slightly wider form for better input spacing */
+    max-width: 90%; /* Ensure responsiveness on smaller screens */
+    padding: 30px;
+    border: none; /* Remove default border */
+    border-radius: 12px; /* More rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* Stronger, more modern shadow */
+    display: flex; /* Use flexbox for form element arrangement */
+    flex-direction: column; /* Stack labels and inputs vertically */
+    gap: 15px; /* Space between form field groups */
+}
+
+label {
+    display: block; /* Ensure labels are on their own line */
+    color: #555; /* Neutral gray for labels */
+    font-weight: 500; /* Slightly bolder labels */
+    margin-bottom: 5px; /* Space between label and input */
+    font-size: 1em;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%; /* Occupy full width of the form field area */
+    padding: 12px;
+    border: 1px solid #ddd; /* Light gray border */
+    border-radius: 8px; /* Rounded input fields */
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    font-size: 1em;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for focus effects */
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #007bff; /* Highlight border on focus with a primary blue */
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25); /* Subtle glowing effect on focus */
+    outline: none; /* Remove default browser outline */
+}
+
+button[type="submit"] {
+    background-color: #28a745; /* Green for the submit button */
+    color: #fff;
+    padding: 12px 25px; /* Adequate padding for a good touch target */
+    border: none;
+    border-radius: 8px; /* Rounded button corners */
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-top: 20px; /* Space above the button */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease; /* Smooth transitions for hover */
+    align-self: center; /* Center the button within the flex container */
+    width: auto; /* Allow the button to size based on content */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+button[type="submit"]:hover {
+    background-color: #218838; /* Darker green on hover */
+    transform: translateY(-2px); /* Slight lift effect on hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Enhanced shadow on hover */
+}
+
+button[type="submit"]:active {
+    background-color: #1e7e34; /* Even darker green on click */
+    transform: translateY(0); /* Button returns to original position on click */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+</style>
+</head>
+<body>
+	<h1 style="text-align: center; color: blue;">Enter Employee
+		Details</h1>
+	<form method="post" action="EmployeeServlet">
+		<label for="name">Name:</label> <input type="text" id="name"
+			name="name" required><br>
+		<br> <label for="department">Department:</label> <input
+			type="text" id="department" name="department" required><br>
+		<br> <label for="salary">Salary:</label> <input type="number"
+			id="salary" name="salary" step="0.01" required><br>
+		<br>
+
+		<button type="submit">Save Employee</button>
+	</form>
+</body>
+</html>

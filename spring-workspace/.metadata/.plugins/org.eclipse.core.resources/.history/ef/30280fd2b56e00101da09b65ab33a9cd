@@ -1,0 +1,28 @@
+package com.coforge.training.studentcrud.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Aug 1, 2025
+* Time		:12:35:43 PM
+* Project	:student-management
+*/
+
+@Controller
+public class StudentController {
+
+	//Program Flow - Client Request --> FC --> UserController --> View
+	@GetMapping("/")
+	public String displayHomePage() {
+		return "index";
+	}
+	
+	@GetMapping("/new")
+	public String displayStudentAddForm(Model m) {
+		Student student=new Student();
+		m.addAttribute(student);
+		return "student-form"; //returns view + student Object
+	}
+}

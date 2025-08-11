@@ -1,0 +1,5 @@
+package com.assignment.virendra.flight.dao;
+
+public class FlightDAO {
+
+}

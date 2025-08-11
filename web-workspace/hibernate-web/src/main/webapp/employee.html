@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Input Employee Details</title>
+
+<style>
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f9; /* Light background for the page */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Ensures the body fills at least the viewport height */
+  margin: 0;
+}
+
+h1 {
+  color: #333; /* Darker heading color for better contrast */
+  margin-bottom: 30px;
+}
+
+form {
+  background-color: #fff; /* White background for the form */
+  padding: 30px;
+  border-radius: 10px; /* More rounded corners */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  max-width: 450px; /* Limit form width */
+  width: 100%;
+  box-sizing: border-box; /* Ensures padding and border are included in the element's total width and height */
+
+}
+
+.form-group {
+
+  margin-bottom: 20px; /* Increased spacing between form groups */
+
+}
+
+label {
+  display: block; /* Labels on their own line */
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #555; /* Slightly lighter label color */
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd; /* Subtle border for input fields */
+  border-radius: 8px; /* Rounded corners for inputs */
+  font-size: 16px;
+  transition: border-color 0.3s ease; /* Smooth transition on focus */
+  box-sizing: border-box; /* Ensures consistent sizing */
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-color: #007bff; /* Highlight border on focus */
+  outline: none; /* Remove default outline */
+}
+
+button[type="submit"] {
+  background-color: #007bff; /* Primary button color (blue) */
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* Smooth transition on hover */
+  width: 100%; /* Full width button */
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3; /* Darker shade of blue on hover */
+}
+</style>
+
+</head>
+<body>
+	<h1 style="text-align: center; color: blue;">Enter Employee
+		Details</h1>
+	<form method="post" action="EmployeeServlet">
+		<label for="name">Name:</label> <input type="text" id="name"
+			name="name" required><br>
+		<br> <label for="department">Department:</label> <input
+			type="text" id="department" name="department" required><br>
+		<br> <label for="salary">Salary:</label> <input type="number"
+			id="salary" name="salary" step="0.01" required><br>
+		<br>
+
+		<button type="submit">Save Employee</button>
+	</form>
+</body>
+</html>

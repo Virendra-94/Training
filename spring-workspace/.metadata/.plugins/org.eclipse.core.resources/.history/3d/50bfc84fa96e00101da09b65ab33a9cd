@@ -1,0 +1,28 @@
+package com.coforge.training.studentcrud.repository;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.stereotype.Repository;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Aug 1, 2025
+* Time		:12:54:11 PM
+* Project	:student-management
+*/
+
+@Repository
+public class StudentDAO {
+
+	//AutoWired - DI Using Field
+	@Autowired
+	private JdbcTemplate jdbcTemplate;
+	
+	// ? - placeholder symbol  - values will be inserted from FORM at run-time
+		public int save(Student stud) {	
+			String sql="INSERT INTO student(firstName,lastName,gender,course) VALUES (?,?,?,?)";
+			//update() is predefined method of JdbcTemplate to insert Record
+			return jdbcTemplate.update(sql,stud.getFirstName(),stud.getLastName(),
+					stud.getGender(),stud.getCourse()); 
+		}
+}

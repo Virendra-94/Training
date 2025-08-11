@@ -1,0 +1,38 @@
+package com.coforge.training.springcore.config;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+import com.coforge.training.springcore.model.Address1;
+import com.coforge.training.springcore.model.Department;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date		:Jul 30, 2025
+* Time		:11:27:48 AM
+* Project	:spring-core
+*/
+
+@Configuration
+public class Employee1Config {
+
+	@Bean
+	public Address1 address1() {
+		return new Address1("123 Main Street", "Spring Field");
+	}
+	
+	@Bean
+	public Address1 address2() {
+		return new Address1("456 Temple Stree", "Mathura");
+	}
+	
+	@Bean
+	public Department department1() {
+		return new Department("Engineering");
+	}
+	
+	@Bean
+	public Department department2() {
+		return new Department("Sales");
+	}
+}

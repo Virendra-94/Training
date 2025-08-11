@@ -1,0 +1,47 @@
+package com.coforge.training.hibernatedemo;
+
+
+
+import org.hibernate.Session;
+
+import org.hibernate.SessionFactory;
+
+import org.hibernate.Transaction;
+
+import org.hibernate.cfg.Configuration;
+
+public class ProductApp {
+
+ public static void main(String[] args) {
+
+  // it is used to configure hibernate App
+
+ Configuration cfg = new Configuration();
+
+   cfg.configure("hibernate.cfg.xml"); //src/main/java
+
+   //it is a factory of sessions
+
+   SessionFactory sf=cfg.buildSessionFactory();
+
+   //create physical connection with db
+
+   Session session = sf.openSession();
+
+   Transaction t = session.beginTransaction(); //unit of work... db transactions
+
+   Product p1 = new Product("HP Printer","Laser Print Quality",25000.00f);
+
+   session.persist(p1); //save object to DB
+
+   t.commit();
+
+   System.out.println("Data Successfully Saved to Database");
+
+   session.close();
+
+   sf.close();
+ }
+
+}
+

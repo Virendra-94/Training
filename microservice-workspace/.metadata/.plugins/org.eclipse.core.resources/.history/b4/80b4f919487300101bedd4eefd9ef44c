@@ -1,0 +1,62 @@
+package com.coforge.training.shopstop.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.coforge.training.shopstop.model.Order;
+import com.coforge.training.stopshop.model.Product;
+
+import io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker;
+
+/**
+ * Author	:Virendra.1.Kumar
+ * Date 		:Aug 6, 2025
+ * Time		:4:42:58 PM
+ * Project	: order-service
+ */
+
+@RestController
+@RequestMapping("/api")
+public class OrderController {
+
+	//Inject instance of OrderService
+	@Autowired
+	private Order orderService;
+
+	//Inject instance of FeignClient
+	@Autowired
+	private Product productClient; 
+	
+	// http://localhost:8082/order-microservice/api/orders
+		@PostMapping("/orders")
+		@CircuitBreaker(name = "productService", fallbackMethod = "createOrderFallback")
+		public ResponseEntity<Order> createOrder(@RequestBody Order myOrder){
+			try {
+				 // InterServices Communication . Using feign Client we call getProductById() of product-service
+				ResponseEntity<Product> product = productClient.getProductById(myOrder.getProductId());
+				System.out.println("Hello"+product.toString());
+				if( product.getStatusCode() == HttpStatus.OK) {
+					Product p=product.getBody();
+					
+				if (p == null) {
+		            return ResponseEntity.notFound().build();
+		        }
+				System.out.println("Hello1"+p.toString());
+		        myOrder.setTotalPrice(p.getPrice() * myOrder.getQuantity()); //price & Product frm product-ms
+		        Order savedOrder = orderService.saveOrder(myOrder);
+		        return ResponseEntity.status(HttpStatus.CREATED).body(savedOrder);
+				}
+				else {
+					 return ResponseEntity.status(product.getStatusCode()).build();
+				}
+		    } catch (Exception e) {
+		        return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).build();
+		    }		
+		}
+}

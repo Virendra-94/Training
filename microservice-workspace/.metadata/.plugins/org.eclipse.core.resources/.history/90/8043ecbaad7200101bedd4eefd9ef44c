@@ -1,0 +1,12 @@
+package com.coforge.training.stopshop.exception;
+
+/**
+* Author	:Virendra.1.Kumar
+* Date 		:Aug 6, 2025
+* Time		:3:40:06 PM
+* Project	: product-service
+*/
+
+public class ResourceNotFoundException {
+
+}
